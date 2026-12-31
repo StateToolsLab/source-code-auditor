@@ -1,0 +1,9 @@
+[
+  {"action": "checkout", "member": "m0007", "item": "B-101", "kind": "book", "day": "2026-10-01", "card_shown": true},
+  {"action": "checkout", "member": "m0007", "item": "D-020", "kind": "dvd", "day": "2026-10-01", "card_shown": true},
+  {"action": "checkout", "member": "m0012", "item": "Z-300", "kind": "magazine", "day": "2026-10-02", "card_shown": true},
+  {"action": "status", "member": "m0007"},
+  {"action": "return", "member": "m0007", "item": "B-101", "day": "2026-10-20"},
+  {"action": "return", "member": "m0007", "item": "D-020", "day": "2026-10-14"},
+  {"action": "return", "member": "m0012", "item": "Z-300", "day": "2026-10-19"}
+]
